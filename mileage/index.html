@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gig mileage deduction calculator: 72.5 and 76 cents per mile</title>
+<meta name="claude:search" content="A free website of tax calculators for gig workers and side hustlers in the US. Visitors enter their side income and see how much to set aside for taxes, their quarterly estimated payments and due dates, self-employment tax, and their mileage deduction. Clean white pages with blue accents, like a personal finance tool site.">
+<meta name="description" content="See your mileage deduction at the 2026 IRS rates, 72.5 cents through June and 76 cents from July, and how much tax it saves, self-employment tax included.">
+<link rel="canonical" href="https://sidegigtaxcalc.com/mileage/">
+<meta property="og:title" content="Gig mileage deduction calculator: 72.5 and 76 cents per mile"><meta property="og:description" content="See your mileage deduction at the 2026 IRS rates, 72.5 cents through June and 76 cents from July, and how much tax it saves, self-employment tax included."><meta property="og:url" content="https://sidegigtaxcalc.com/mileage/"><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="../">GigTax Calc</a>
+<nav><a href="../set-aside/">Set aside</a><a href="../quarterly-tax/">Quarterly</a><a href="../self-employment-tax/">SE tax</a><a href="../mileage/" class="on" aria-current="page">Mileage</a></nav></div></header>
+<main class="wrap"><h1>Gig mileage deduction calculator</h1><div class="grid"><form data-c="mi">
+<label>Tax year<select name="yr"><option>2027</option><option selected>2026</option></select></label>
+<div class="row"><label>Business miles, Jan to Jun<input name="m1" inputmode="decimal" value="4500"></label>
+<label>Business miles, Jul to Dec<input name="m2" inputmode="decimal" value="4500"></label></div>
+<p class="note" style="margin:-6px 0 0">Miles for deliveries, rides and trips to clients. Not your commute to a W-2 job.</p>
+<label>Your income tax bracket<select name="br"><option value=".10">10%</option><option value=".12" selected>12%</option><option value=".22">22%</option><option value=".24">24%</option><option value=".32">32%</option></select></label>
+<label>State income tax rate (%)<input name="sr" inputmode="decimal" value="4"></label>
+</form><div class="out" id="o-mi"></div></div><div class="how"><h2>Standard mileage rate</h2>
+<p>For 2026 the IRS business rate is 72.5 cents per mile from January through June and 76 cents per mile from July 1 through December, after a mid-year increase for higher fuel costs (IRS Announcement 2026-11). That is why the calculator asks for miles in each half of the year. The rate covers gas, insurance, repairs and depreciation, so you do not also deduct those.</p>
+<p>The IRS usually announces the next year's rate in late December. Until it does, the 2027 option uses the latest rate, 76 cents, and this page will update.</p>
+<p>Keep a mileage log with the date, miles and purpose of each trip. Most gig apps only count miles while you are on a delivery or ride.</p></div>
+<section class="more"><h2>More calculators</h2><div class="cards">
+<a href="../set-aside/"><b>How much to set aside</b>The percent of every payout to save for taxes.</a>
+<a href="../quarterly-tax/"><b>Quarterly estimated tax</b>What to pay the IRS each quarter, and when.</a>
+<a href="../self-employment-tax/"><b>Self-employment tax</b>Social Security and Medicare on your side income.</a>
+<a href="../mileage/"><b>Mileage deduction</b>How much your driving lowers your tax bill.</a>
+</div></section></main>
+<footer><div class="wrap">
+<p>These calculators give estimates for US federal tax using IRS figures for 2026 and 2027. They do not cover every situation, such as credits, itemized deductions or very high incomes. This is not tax advice; check with a tax professional for your own return.</p>
+<p>Sources: IRS inflation adjustments for tax years 2026 and 2027, IRS Notice 2026-10 and Announcement 2026-11 (mileage), Social Security Administration wage base.</p>
+<p class="links"><a href="../">Home</a><a href="../about/">About and disclaimer</a><a href="../privacy/">Privacy</a></p>
+</div></footer>
+<script src="../assets/calc.js"></script>
+</body>
+</html>

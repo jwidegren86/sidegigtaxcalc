@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quarterly estimated tax calculator for 1099 and gig workers</title>
+<meta name="claude:search" content="A free website of tax calculators for gig workers and side hustlers in the US. Visitors enter their side income and see how much to set aside for taxes, their quarterly estimated payments and due dates, self-employment tax, and their mileage deduction. Clean white pages with blue accents, like a personal finance tool site.">
+<meta name="description" content="Work out your quarterly estimated tax payments and due dates for 2026 and 2027, using the 90% rule or the safe harbor from last year's tax.">
+<link rel="canonical" href="https://sidegigtaxcalc.com/quarterly-tax/">
+<meta property="og:title" content="Quarterly estimated tax calculator for 1099 and gig workers"><meta property="og:description" content="Work out your quarterly estimated tax payments and due dates for 2026 and 2027, using the 90% rule or the safe harbor from last year's tax."><meta property="og:url" content="https://sidegigtaxcalc.com/quarterly-tax/"><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="../">GigTax Calc</a>
+<nav><a href="../set-aside/">Set aside</a><a href="../quarterly-tax/" class="on" aria-current="page">Quarterly</a><a href="../self-employment-tax/">SE tax</a><a href="../mileage/">Mileage</a></nav></div></header>
+<main class="wrap"><h1>Quarterly estimated tax calculator</h1><div class="grid"><form data-c="qtr">
+<div class="row"><label>Tax year<select name="yr"><option selected>2027</option><option>2026</option></select></label><label>Filing status<select name="st"><option value="s">Single</option><option value="j">Married, joint</option></select></label></div>
+<label>Expected side hustle profit<input name="net" inputmode="decimal" value="18000"></label>
+<label>W-2 pay<input name="w2" inputmode="decimal" value="42000"></label>
+<label>Federal tax withheld from W-2 paychecks<small>Year total. Find it on your pay stub, or leave 0</small><input name="wh" inputmode="decimal" value="3000"></label>
+<label>Last year's total federal tax<small>Line 24 of last year's Form 1040. Optional, for the safe harbor</small><input name="ly" inputmode="decimal" value=""></label>
+</form><div class="out" id="o-qtr"></div></div><div class="how"><h2>Do I have to pay quarterly?</h2>
+<p>The IRS expects quarterly payments if you will owe $1,000 or more when you file. You avoid the underpayment penalty if your payments plus withholding cover at least 90% of this year's tax, or 100% of last year's total tax (110% if last year's income was over $150,000). This calculator shows the smaller of the two, which is the least you can pay without a penalty.</p>
+<p>The fourth 2026 payment is due January 15, 2027. For 2027 the dates are April 15, June 15 and September 15, 2027, then January 18, 2028.</p>
+<p>Pay online at IRS Direct Pay or through your IRS online account. Choose "estimated tax" and Form 1040-ES.</p></div>
+<section class="more"><h2>More calculators</h2><div class="cards">
+<a href="../set-aside/"><b>How much to set aside</b>The percent of every payout to save for taxes.</a>
+<a href="../quarterly-tax/"><b>Quarterly estimated tax</b>What to pay the IRS each quarter, and when.</a>
+<a href="../self-employment-tax/"><b>Self-employment tax</b>Social Security and Medicare on your side income.</a>
+<a href="../mileage/"><b>Mileage deduction</b>How much your driving lowers your tax bill.</a>
+</div></section></main>
+<footer><div class="wrap">
+<p>These calculators give estimates for US federal tax using IRS figures for 2026 and 2027. They do not cover every situation, such as credits, itemized deductions or very high incomes. This is not tax advice; check with a tax professional for your own return.</p>
+<p>Sources: IRS inflation adjustments for tax years 2026 and 2027, IRS Notice 2026-10 and Announcement 2026-11 (mileage), Social Security Administration wage base.</p>
+<p class="links"><a href="../">Home</a><a href="../about/">About and disclaimer</a><a href="../privacy/">Privacy</a></p>
+</div></footer>
+<script src="../assets/calc.js"></script>
+</body>
+</html>
